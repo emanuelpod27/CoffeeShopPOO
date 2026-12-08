@@ -1,10 +1,10 @@
 # CoffeeShopPOO
-Aplicație Java pentru gestionarea comenzilor dintr-o cafenea, făcut ca proiect la Programare Orientată pe Obiecte(UTCN, anul 2, semestrul 1).
+Aplicație Java pentru gestionarea comenzilor dintr-o cafenea, realizată ca proiect la Programare Orientată pe Obiecte (UTCN, anul 2, semestrul 1).
 
 ## Descriere
-Aplicația simulează fluxul de comenzi al unei cafenele. Clienții pot vizualiza meniul, își pot compune o comandă(la masă sau la pachet) și o pot plăti fie cu cardul sau numerar. Angajații preiau comenziile si le actualizează statusul, iar administratorul gestionează meniul și vede statistici de vânzări.
+Aplicația simulează fluxul de comenzi al unei cafenele. Clienții pot vizualiza meniul, își pot compune o comandă (la masă sau la pachet) și o pot plăti fie cu cardul,fie cu numerar. Angajații preiau comenziile și le actualizează statusul, iar administratorul gestionează meniul și vede statistici de vânzări.
 
-Plata cu cardul este simulată(nu se procesează plăți reale și nu se stochează datele cardului)
+Plata cu cardul este simulată (nu se procesează plăți reale și nu se stochează datele cardului).
 
 ## Funcționalități
 1.Autentificare / creare cont
