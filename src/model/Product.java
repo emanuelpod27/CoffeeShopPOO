@@ -41,6 +41,6 @@ public abstract class Product {
 
     @Override
     public String toString(){
-        return description() + "-" + String.format(".2f", calcPrice()) + "lei";
+        return description() + " - " + String.format("%.2f", calcPrice()) + " lei";
     }
 }
